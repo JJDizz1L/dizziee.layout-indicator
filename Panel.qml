@@ -62,8 +62,8 @@ BarWidget {
     anchors.fill: parent
     bar: root.bar
     text: root.glyphFor(root.layout)
-    fixedWidth: root.bar && root.bar.vertical ? -1 : Style.space(27)
-    fixedHeight: root.bar && root.bar.vertical ? Style.space(26) : -1
+    fixedWidth: root.vertical ? -1 : Style.space(27)
+    fixedHeight: root.vertical ? Style.space(26) : -1
     tooltipText: strings.t("layout.tooltip").arg(root.layout)
   }
 }
